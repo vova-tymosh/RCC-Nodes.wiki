@@ -1,5 +1,3 @@
-# Fabrication
-
 1. Download all 3 files from [fabrication](fabrication) folder above, 
 2. Go to (jlcpcb.com)
 3. Click **Instant Quote** and then **Uplolad Gerber**
